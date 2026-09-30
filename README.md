@@ -111,11 +111,10 @@ Canvas      Screen Space - Overlay · HUD(Script)
 | 트리에 보이는 항목 | Clear, Render2D Pass, BlitFinalToBackBuffer, Draw Procedural | Clear, Render2D Pass, BlitFinalToBackBuffer, Draw Procedural |
 | 드로우콜 줄 수 | 1 | 1 |
 
-## 스크린샷
-
-![Frame Debugger](https://github.com/lee-tokyo/web2d_20241399_project/blob/main/frame%20debugger.png?raw=true)
-
-![SRP Measurement](https://github.com/lee-tokyo/web2d_20241399_project/blob/main/srp%20measurement.png?raw=true)
+## 3주차 실습 스크린샷
+| Frame Debugger | SRP Measurement |
+|:---:|:---:|
+| ![Frame Debugger](./frame_debugger.png) | ![SRP Measurement](./srp_measurement.png) |
 
 ## 4. 실행 방법
 
