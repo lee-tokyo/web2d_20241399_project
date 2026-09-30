@@ -114,10 +114,10 @@ Canvas      Screen Space - Overlay · HUD(Script)
 ## 스크린샷
 
 ### SRP 측정
-![SRP 측정](Screenshots/srp_measurement.png)
+![SRP Measurement](./srp%20measurement.png)
 
 ### Frame Debugger
-![Frame Debugger](Screenshots/frame_debugger.png)
+![Frame Debugger](./frame%20debugger.png)
 
 ## 4. 실행 방법
 
