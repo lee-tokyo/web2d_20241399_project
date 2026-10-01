@@ -116,6 +116,25 @@ Canvas      Screen Space - Overlay · HUD(Script)
 |:---:|:---:|
 | ![Frame Debugger](./frame_debugger.png) | ![SRP Measurement](./srp_measurement.png) |
 
+## 3. 4주차 — Tilemap 렌더링 최적화
+
+### #1 기본 Chunk 테스트
+![Stats #1](스크린샷/Stats_1.png)
+
+### #2 Individual 테스트
+![Stats #2](스크린샷/Stats_2.png)
+
+### #6 Mixed + Atlas 테스트
+![Stats #6](스크린샷/Stats_6.png)
+
+### 4. 성능 측정 기록표 이미지
+![Performance Measurement Record](스크린샷/Record.png)
+
+### 5. 추가 분석
+Sprite Atlas를 적용하면 여러 텍스처가 하나로 합쳐져 텍스처 전환과 DrawCalls를 줄일 수 있다.
+Tris는 큰 변화가 없으며, 실제 성능 차이는 Stats 측정값을 통해 확인할 수 있다.
+기존 Mixed(#3)와 Mixed + Atlas(#6)의 측정값을 비교하여 성능 변화를 확인하였다.
+
 ## 4. 실행 방법
 
 ### 에디터에서 실행
