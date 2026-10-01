@@ -119,13 +119,13 @@ Canvas      Screen Space - Overlay · HUD(Script)
 ## 3. 4주차 — Tilemap 렌더링 최적화
 
 ### #1 기본 Chunk 테스트
-![Stats #1](스크린샷/#1.png)
+![#1 Stats](./스크린샷/1.png)
 
 ### #2 Individual 테스트
-![Stats #2](스크린샷/#2.png)
+![#2 Stats](./스크린샷/2.png)
 
 ### #6 Mixed + Atlas 테스트
-![Stats #6](스크린샷/#6.png)
+![#6 Stats](./스크린샷/6.png)
 
 ### 4. 성능 측정 기록표 이미지
 ![Performance Measurement Record](스크린샷/Record.png)
