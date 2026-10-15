@@ -129,7 +129,7 @@ Canvas      Screen Space - Overlay · HUD(Script)
 
 ### 4. 성능 측정 기록표 이미지
 ![Performance Measurement Record](스크린샷/Record.png)
-※2026/9/25 측정, 10/25는 오타입니다.
+※2026/9/25 측정
 
 ### 5. 추가 분석
 Sprite Atlas를 적용하면 여러 텍스처가 하나로 합쳐져 텍스처 전환과 DrawCalls를 줄일 수 있다.
