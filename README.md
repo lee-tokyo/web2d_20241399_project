@@ -211,7 +211,7 @@ AI 에셋을 Unity 게임에 적용하고 기존 에셋과 렌더링 및 브라�
 
 ## 결과물 및 아트 가이드
 
-- [ArtGuide.md 보기](Assets/CG2Week6/ArtGuide/ArtGuide.md)
+- [ArtGuide.md 보기](./ArtGuide.md)
 
 ### 색상 팔레트
 
