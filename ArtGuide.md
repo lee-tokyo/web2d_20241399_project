@@ -1,6 +1,6 @@
 # 아트 가이드 — web2d_2
 
-> 테마 **My Palette** · 조화 규칙 보색 · Color Space **Linear** · 생성 2026-10-29 03:20
+> 테마 **My Palette** · 조화 규칙 보색 · Color Space **Linear** · 생성 2026-10-16
 > 이 문서는 `CG2 Lab → 6주차 → 5`가 프로젝트에 실제로 적용된 값에서 자동으로 만든다. 값을 바꾸면 다시 내보낸다.
 
 ![palette](palette_swatch.png)
