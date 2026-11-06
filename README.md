@@ -241,6 +241,36 @@ AI 에셋을 Unity 게임에 적용하고 기존 에셋과 렌더링 및 브라�
 
 ![6주차 측정 기록표](스크린샷/6week_4.png)
 
+## 7주차 실습 — Normal Map과 2D 입체감
+
+## 1. 7주차 실습 요약
+1. Normal Map을 이용하여 2D 스프라이트에 표면의 방향 정보를 추가하고 빛의 방향에 따른 입체감을 표현했다.
+2. 캐릭터는 혼합 방식, 타일은 밝기 방식으로 노멀 맵을 제작하고 Sprite Editor의 Secondary Textures에 연결했다.
+3. 조명의 Normal Maps 설정에 따른 입체감 변화와 DrawCalls, SetPass, 렌더 텍스처 및 메모리 비용을 측정했다.
+
+## 2. 측정 #1 · #2 · #3 표(Console 그대로)
+
+![측정 #1](Captures/7week1.png)
+
+![측정 #2](Captures/7week2.png)
+
+![측정 #3](Captures/7week3.png)
+
+
+## 3. 그림 3장(Captures)
+
+![실험 씬](Captures/measure1_lab_left_right.png)
+
+![벽 타일 노멀 맵](Captures/method_tile_wall_32.png)
+
+![노멀 맵 적용 전후](Captures/week7_normalmap_before_after.png)
+
+
+## 4. 조명을 움직이는 짧은 GIF · 영상
+[조명 이동 MP4 영상 보기](Captures/Lighting.mp4)
+
+
+
 
 ## 4. 실행 방법
 
