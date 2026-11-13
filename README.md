@@ -366,6 +366,16 @@ AI 에셋을 Unity 게임에 적용하고 기존 에셋과 렌더링 및 브라�
 - 특히 ⓔ에서 ⓕ로 변경했을 때 그림자 조명 수가 5개에서 13개로 증가하면서 DrawCalls는 82에서 146으로, SetPass는 149에서 309로 증가하였다.
 - ⓖ에서는 조명과 그림자 조명이 각각 21개로 증가하면서 DrawCalls 226, SetPass 485, 메모리 232.6 MB를 기록하였다.
 
+![week8_a_week7](https://raw.githubusercontent.com/lee-tokyo/web2d_20241399_project/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/week8_a_week7.png)
+
+![week8_b_lights](https://raw.githubusercontent.com/lee-tokyo/web2d_20241399_project/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/week8_b_lights.png)
+
+![week8_before_after](https://raw.githubusercontent.com/lee-tokyo/web2d_20241399_project/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/week8_before_after.png)
+
+![week8_c_shadows](https://raw.githubusercontent.com/lee-tokyo/web2d_20241399_project/main/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7/week8_c_shadows.png)
+
+
+
 ## 4. 실행 방법
 
 ### 에디터에서 실행
