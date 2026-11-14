@@ -374,6 +374,8 @@ AI 에셋을 Unity 게임에 적용하고 기존 에셋과 렌더링 및 브라�
 
 ![week8_c_shadows](./스크린샷/week8_c_shadows.png)
 
+[▶ 8주차 영상](스크린샷/8week_video.mp4)
+
 
 
 ## 4. 실행 방법
