@@ -694,7 +694,7 @@ C 조건에서는 평균 프레임 시간 4.17ms, 최대 프레임 시간 9.70ms
 ### 에디터에서 실행
 
 ```
-1. Unity 6000.5.1f1로 프로젝트 열기
+1. Unity 6000.3.11f1로 프로젝트 열기
 2. Assets/StarterProject/Scenes/SampleScene 열기
 3. ▶ Play 버튼 클릭
 ```
